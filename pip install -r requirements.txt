@@ -1,1 +1,2 @@
 python -m pip install aiogram matplotlib
+pyTelegramBotAPI pillow
